@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <title>JavaScript Practice</title>
+  </head>
+  <body>
+    <h1>DSA PRACTISE</h1>
+    <input type="text" id="searchInput" />
+    <button onclick="getSearch()">GEt id</button>
+
+    <script>
+      const nums = [4, 7, 2, 9, 7];
+
+
+      function getSearch() {
+        const search = Number(document.getElementById("searchInput").value);
+        let data = nums;
+
+        if (search >= 0 && search < data.length) {
+          alert(data[search]);
+        } else {
+          alert("Please Enter Valid Format");
+        }
+      }
+    </script>
+  </body>
+</html>
